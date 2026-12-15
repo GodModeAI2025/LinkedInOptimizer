@@ -253,3 +253,7 @@ Offene Punkte, ohne Termin:
 Die Versionsnummer steht in der Datei `VERSION`. README, SKILL.md, Landingpage und Report-Template führen sie als Kopie; `scripts/check_versions.py` vergleicht sie bei jedem Push gegen `VERSION` und schlägt bei Abweichung fehl. Der Release-Workflow prüft zusätzlich, dass der Tagname zu `VERSION` passt.
 
 Aktuelle Version: v2.6.0. Was sich je Version geändert hat, steht in [CHANGELOG.md](CHANGELOG.md).
+
+## Lizenz
+
+Privates Forschungs- und Schulungsprojekt. Für die eigenen Beiträge gilt die [MIT-Lizenz](LICENSE).
